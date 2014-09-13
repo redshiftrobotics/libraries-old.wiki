@@ -26,6 +26,8 @@ Importing the libraries is fairly easy. You will need to use the Git shell for t
 * Updating your submodule (TODO)
 * Ensuring that your submodule is properly downloaded (TODO)
 
+## Footnotes
+
 <sup>1</sup>: These instructions were designed for GitHub for Windows 2.x. The interface may be different in future GitHub for Windows versions, or in GitHub for Windows 1.x. Using GitHub for Windows is not required if you prefer to use Git differently; all you need is a shell that can use the `git` command.
 
 <sup>2</sup>: If for some reason you would like a read-write submodule instead of a readonly submodule, use `git submodule add git@github.com:saasrobotics/Libraries.git $target` (if your team tends to open the Git Shell from GitHub for Windows) or `git submodule add https://github.com/saasrobotics/Libraries.git` (if your team tends to open the Git Shell from something other than GitHub for Windows). If in doubt, choose the first one.
