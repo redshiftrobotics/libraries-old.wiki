@@ -23,8 +23,8 @@ Importing the libraries is fairly easy. You will need to use the Git shell for t
 
 ## Performing maintenance on your submodule
 
-* Updating your submodule (TODO)
-* Ensuring that your submodule is properly downloaded (TODO)
+* [Updating your submodule][4]
+* Ensuring that your submodule is properly downloaded (troubleshooting) (TODO)
 
 ## Footnotes
 
@@ -35,4 +35,4 @@ Importing the libraries is fairly easy. You will need to use the Git shell for t
  [1]: https://github.com/saasrobotics/Libraries/commit/a55236c4af35ea0383b721cde3e255d766b34698
  [2]: http://git-scm.com/docs/git-submodule
  [3]: http://git-scm.com/book/en/Git-Tools-Submodules
-
+ [4]: https://github.com/saasrobotics/Libraries/wiki/How-to-update-your-libraries-submodule
