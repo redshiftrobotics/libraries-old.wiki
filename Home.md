@@ -5,10 +5,20 @@ Welcome to the SAAS Robotics libraries wiki! This wiki has two purposes:
 
 Here's some useful links, organized by topic.
 
-## Installation and maintinence
+## Library installation and maintenance
 
 * [Adding the SAAS libraries to your repository][1]
 * [Updating your copy of the SAAS libraries][2]
 
+## SAAS standards
+
+* [Standard SAAS repository layout][3]
+
+## TODO
+
+* Code style guide
+* Navigating between repositories
+
  [1]: https://github.com/saasrobotics/Libraries/wiki/Adding-the-SAAS-libraries-to-your-repository
  [2]: https://github.com/saasrobotics/Libraries/wiki/How-to-update-your-libraries-submodule
+ [3]: https://github.com/saasrobotics/Libraries/wiki/Standard-SAAS-repository-layout
