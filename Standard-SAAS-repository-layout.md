@@ -10,7 +10,7 @@ $teamnumber
 |- Documentation
 |- Utilities
 |- .gitmodules
-|- LICENSE
+|- COPYING
 |- README.md
 ```
 
