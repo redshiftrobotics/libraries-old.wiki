@@ -8,6 +8,8 @@ Unless there is a very specific reason that you want to update the libraries, yo
 
 If you're at SAAS, you may want consult either Isaac or AJ (the maintainers of the libraries) as to whether or not you should upgrade. They will be able to evaluate your specific situation, provide advice, and help you perform the upgrade.
 
+See also our [versioning policy][2].
+
 ## Steps
 
 If you still want to update your submodule, here's the step-by-step:
@@ -25,3 +27,4 @@ If you still want to update your submodule, here's the step-by-step:
 <sup>2</sup>: By executing `git add $target`.
 
  [1]: https://github.com/saasrobotics/Libraries/wiki/Adding-the-SAAS-libraries-to-your-repository
+ [2]: https://github.com/saasrobotics/Libraries/wiki/Versioning-policy
