@@ -1,4 +1,4 @@
-# Versions at a glance
+## Versions at a glance
 
 **Current API version:** 1.0
 
@@ -6,13 +6,13 @@
 
 **Obsolete API versions:** none
 
-# Introduction
+## Introduction
 
 SAAS uses [GitHub Flow][1] as a development methodology. Therefore, because we consider changing the API "breakage", SAAS makes every effort to keep a consistent API across commits. Since we use GitHub Flow, we don't version our libraries. You should be able to upgrade to a newer commit of the library without fear of serious breakage.
 
 Instead of versioning the library, we version our API. Details below.
 
-# API minor versions
+## API minor versions
 
 Occasionally, we will bump the API number by a minor version (for example, 1.0 to 1.1). This is to indicate that some large, useful feature has landed.
 
@@ -20,7 +20,7 @@ We may not always do this for new features. Just because the API version hasn't 
 
 Even if the API changes a minor version, it is still backwards-compatible and thus, it is safe to update your library.
 
-# API migration process
+## API migration process
 
 Occasionally, we may want to change the API in such a way that it is backwards-incompatible. This type of breakage is an annoying but necessary part of moving our stack forward. When we do this type of transition, we will try to make sure that the transition is easy. Here are the steps that we will take:
 
