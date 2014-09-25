@@ -9,10 +9,12 @@ Here's some useful links, organized by topic.
 
 * [Adding the SAAS libraries to your repository][1]
 * [Updating your copy of the SAAS libraries][2]
+* [Understanding library versioning][3]
 
 ## SAAS standards
 
-* [Standard SAAS repository layout][3]
+* [SAAS Style Guide][4]
+* [Standard SAAS repository layout][5]
 
 ## TODO
 
@@ -21,4 +23,6 @@ Here's some useful links, organized by topic.
 
  [1]: https://github.com/saasrobotics/Libraries/wiki/Adding-the-SAAS-libraries-to-your-repository
  [2]: https://github.com/saasrobotics/Libraries/wiki/How-to-update-your-libraries-submodule
- [3]: https://github.com/saasrobotics/Libraries/wiki/Standard-SAAS-repository-layout
+ [3]: https://github.com/saasrobotics/Libraries/wiki/Versioning-policy
+ [4]: https://github.com/saasrobotics/Libraries/wiki/Style-guide
+ [5]: https://github.com/saasrobotics/Libraries/wiki/Standard-SAAS-repository-layout
