@@ -16,8 +16,8 @@ Here's some useful links, organized by topic.
 
 ## TODO
 
-* Code style guide
 * Navigating between repositories
+* Ensuring that your submodule is properly downloaded (troubleshooting)
 
  [1]: https://github.com/saasrobotics/Libraries/wiki/Adding-the-SAAS-libraries-to-your-repository
  [2]: https://github.com/saasrobotics/Libraries/wiki/How-to-update-your-libraries-submodule
