@@ -11,7 +11,7 @@ All filenames and directory names will be capitalized. Variable, constant, funct
 
 ## Indentation
 
-All code shall be properly indented such that the scope can be immediately determined based on the indentation level. Indentation shall use smart tabs - that is, hard tabs unless you need to align something, in which case you use hard tabs followed by an indeterminate number of spaces.
+All code shall be properly indented such that the scope can be immediately determined based on the indentation level. Indentation shall use smart tabs - that is, hard tabs (i.e. tab character) unless you need to align something, in which case you use hard tabs followed by an indeterminate number of spaces.
 
 ## Curly braces and argument parenthesis
 
