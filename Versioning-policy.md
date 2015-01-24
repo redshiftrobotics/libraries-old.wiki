@@ -8,7 +8,7 @@
 
 ## Introduction
 
-SAAS uses [GitHub Flow][1] as a development methodology. Therefore, because we consider changing the API "breakage", SAAS makes every effort to keep a consistent API across commits. Since we use GitHub Flow, we don't version our libraries. You should be able to upgrade to a newer commit of the library without fear of serious breakage.
+SAAS uses [GitHub Flow][1] as a development methodology. Therefore, because we consider changing the API "breakage", SAAS makes every effort to keep a consistent API across commits. Since we use GitHub Flow, we don't version our libraries. You should be able to upgrade to a newer commit of the library without fear of serious breakage (although we still recommend against doing this at inconvenient times, just in case).
 
 Instead of versioning the library, we version our API. Details below.
 
